@@ -102,5 +102,7 @@ curl "http://localhost:5000/api/weather?city=Atlantis12345"
 
 <img width="1682" height="885" alt="image" src="https://github.com/user-attachments/assets/8174ded7-d281-4fc8-926e-67be2e625e29" />
 
-<img width="1749" height="885" alt="image" src="https://github.com/user-attachments/assets/65c52cd5-c896-4559-82bd-ef340e9eb2ec" />
+<img width="1713" height="808" alt="image" src="https://github.com/user-attachments/assets/01c06502-1147-49e3-9ce8-6ed77a11375b" />
+
+Взято через кеш
 

@@ -5,9 +5,9 @@ API-обёртка над внешним сервисом (open-meteo.com) с к
 ## Стек технологий
 - .NET 8
 - ASP.NET Core Web API
-- IHttpClientFactory (типизированный клиент)
+- IHttpClientFactory 
 - IMemoryCache
-- Swagger (Swashbuckle)
+- Swagger
 
 ## Функциональные возможности
 - GET /api/weather?city=... — возвращает текущую температуру и описание погоды для указанного города.
@@ -99,3 +99,8 @@ curl "http://localhost:5000/api/weather?city=Atlantis12345"
   "detail": "The request was canceled due to the configured HttpClient.Timeout of 5 seconds elapsing."
 }
 ```
+
+<img width="1682" height="885" alt="image" src="https://github.com/user-attachments/assets/8174ded7-d281-4fc8-926e-67be2e625e29" />
+
+<img width="1749" height="885" alt="image" src="https://github.com/user-attachments/assets/65c52cd5-c896-4559-82bd-ef340e9eb2ec" />
+
